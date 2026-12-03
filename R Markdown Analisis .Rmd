@@ -648,7 +648,7 @@ library(knitr)    # tabel kable
 **Langkah 3 — Path berkas, warna tema, dan fungsi bantu:**
 
 ```{r path-dan-tema}
-dir_data <- "E:/KULIAH/Semester 5/Spasial/SPASIAL PROJECT"
+dir_data <- "Data"
 
 # Nama Excel pada Windows terlihat sebagai "Chicago_ACS2014 (1)".
 # Ekstensi .xlsx biasanya disembunyikan oleh File Explorer.
