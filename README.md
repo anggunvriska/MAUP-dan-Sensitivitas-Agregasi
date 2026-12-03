@@ -78,10 +78,7 @@ Dashboard dikembangkan menggunakan R Shiny untuk menyajikan hasil analisis melal
 
 ## Anggota Kelompok
 
-Rovita Dwi Pratiwi
-Nurul Syfa Mauludina
-Anggun Vriska Damayanti
-Griselda Haifa Berwyn Pasya
+Rovita Dwi Pratiwi, Nurul Syfa Mauludina, Anggun Vriska Damayanti, Griselda Haifa Berwyn Pasya
 
 ## Kesimpulan
 
