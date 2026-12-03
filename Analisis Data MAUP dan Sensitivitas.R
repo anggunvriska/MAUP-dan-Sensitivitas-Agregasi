@@ -1,12 +1,4 @@
 # ============================================================
-# ANALISIS SPASIAL CHICAGO: SCALE EFFECT DAN ZONING EFFECT
-# Data: Chicago ACS 2014
-# Unit mikro : 77 Community Areas
-# Unit makro : 9 Chicago Sides
-# ============================================================
-
-
-# ============================================================
 # 1. MEMANGGIL PACKAGE
 # ============================================================
 
@@ -22,10 +14,10 @@ library(spdep)
 # ============================================================
 
 # Input data Excel
-chicago_data <- read_excel("Chicago_ACS2014 (1).xlsx")
+chicago_data <- read_excel("Data/Chicago_ACS2014 (1).xlsx")
 
 # Membaca shapefile
-peta_chicago <- st_read("ComArea_ACS14_f.shp")
+peta_chicago <- st_read("Data/ComArea_ACS14_f.shp")
 
 # Memeriksa struktur data
 str(chicago_data)
