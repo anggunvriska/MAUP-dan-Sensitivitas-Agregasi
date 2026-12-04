@@ -1,33 +1,43 @@
 
-# MAUP dan Sensitivitas Agregasi Spasial
+# MAUP dan Sensitivitas Agregasi Wilayah Kota Chicago
 
 ## Deskripsi Project
 
-Project ini menganalisis sensitivitas hubungan antara kemiskinan dan kejahatan properti terhadap perubahan unit agregasi wilayah di Kota Chicago menggunakan pendekatan Modifiable Areal Unit Problem (MAUP).
+Penelitian ini membahas bagaimana perubahan skala dan pengelompokan wilayah dapat memengaruhi hubungan antara kemiskinan dan kejahatan properti di Kota Chicago melalui pendekatan Modifiable Areal Unit Problem (MAUP).
 
-Analisis dilakukan dengan membandingkan skala wilayah dan konfigurasi pengelompokan yang berbeda untuk mengetahui pengaruh agregasi terhadap korelasi, autokorelasi spasial, dan klasifikasi wilayah.
+Analisis dilakukan dengan membandingkan beberapa konfigurasi wilayah untuk melihat perubahan korelasi, pola spasial, dan klasifikasi wilayah. Hasil penelitian kemudian disajikan melalui dashboard interaktif agar lebih mudah dipahami dan dieksplorasi.
 
 ## Tujuan Penelitian
 
-- Mengidentifikasi pola spasial kemiskinan dan kejahatan properti.
-- Menganalisis pengaruh Scale Effect dan Zoning Effect.
-- Mengevaluasi sensitivitas hasil terhadap matriks bobot spasial.
-- Mengidentifikasi perubahan kategori wilayah akibat agregasi.
-- Menyajikan hasil melalui dashboard interaktif berbasis R Shiny.
+- Mengidentifikasi pola spasial kemiskinan dan kejahatan properti di Kota Chicago.
+- Menganalisis pengaruh perubahan skala dan konfigurasi wilayah melalui Scale Effect dan Zoning Effect.
+- Mengetahui sensitivitas hasil analisis terhadap penggunaan bobot spasial yang berbeda.
+- Mengidentifikasi perubahan kategori dan variasi wilayah akibat agregasi.
+- Menyajikan hasil analisis melalui dashboard interaktif berbasis R Shiny.
 
 ## Data Penelitian
 
-Penelitian menggunakan data Chicago ACS 2014 dengan 77 Community Areas sebagai unit analisis dasar.
+Data yang digunakan bersumber dari GeoDa Center dengan 77 Community Areas di Kota Chicago sebagai unit analisis dasar. Penelitian menggunakan indikator tahun 2014 yang dilengkapi dengan data spasial berupa shapefile.
 
-Variabel penelitian:
-- Pov185P: Persentase penduduk dengan pendapatan di bawah 185% ambang kemiskinan.
-- PropCrRt: Proporsi kejahatan properti.
+Sumber data dapat diakses melalui:
 
-Konfigurasi wilayah:
-- 77 Community Areas (Mikro).
-- 9 Chicago Sides (Makro).
-- 9 Zona Random Region Growing.
-- 9 Zona SKATER.
+[GeoDa Center – Chicago Health and Socio-Economics](https://geodacenter.github.io/data-and-lab/comarea_vars/)
+
+### Variabel Penelitian
+
+| Variabel | Keterangan |
+|---|---|
+| Pov185P | Persentase penduduk dengan pendapatan di bawah 185% ambang kemiskinan. |
+| PropCrRt | Rasio jumlah kejahatan properti terhadap jumlah penduduk. |
+
+### Konfigurasi Wilayah
+
+Analisis dilakukan menggunakan empat konfigurasi wilayah:
+
+- 77 Community Areas sebagai unit analisis mikro.
+- 9 Chicago Sides sebagai unit analisis makro.
+- 9 zona alternatif Random Region Growing.
+- 9 zona alternatif SKATER.
 
 ## Metode Analisis
 
@@ -36,50 +46,60 @@ Konfigurasi wilayah:
 - Local Indicators of Spatial Association (LISA)
 - Korelasi Pearson dan Spearman
 - Scale Effect
-- Zoning Effect 1: Random Region Growing
-- Zoning Effect 2: SKATER
+- Zoning Effect 1 – Random Region Growing
+- Zoning Effect 2 – SKATER
 - Sensitivitas Bobot Spasial (Queen, Rook, dan kNN4)
 - Analisis Perubahan Kategori
 - Analisis Variasi dan Eta Squared
 
 ## Hasil Utama
 
-Hasil penelitian menunjukkan bahwa perubahan skala dan konfigurasi wilayah memengaruhi nilai korelasi, autokorelasi spasial, serta klasifikasi kemiskinan dan kejahatan properti.
+Hasil penelitian menunjukkan bahwa penggunaan unit agregasi yang berbeda dapat menghasilkan arah dan kekuatan korelasi, pola autokorelasi spasial, serta klasifikasi wilayah yang berbeda.
 
-Temuan tersebut menunjukkan adanya MAUP sehingga pemilihan unit agregasi perlu diperhatikan dalam analisis dan interpretasi data spasial.
+Korelasi Pearson antara kemiskinan dan kejahatan properti yang awalnya positif pada tingkat Community Areas berubah menjadi negatif setelah diagregasi ke Chicago Sides. Selain itu, pada konfigurasi SKATER, sebanyak 70,13% Community Areas mengalami perubahan kategori kejahatan properti dibandingkan dengan Chicago Sides.
+
+Hal ini menunjukkan adanya MAUP dan pentingnya mempertimbangkan pemilihan unit analisis dalam menginterpretasikan karakteristik suatu wilayah.
 
 ## Dashboard Interaktif
 
-Dashboard dikembangkan menggunakan R Shiny untuk menyajikan hasil analisis melalui peta, grafik, dan tabel interaktif.
+Dashboard dikembangkan menggunakan R Shiny untuk memudahkan pengguna dalam memahami dan mengeksplorasi hasil penelitian melalui peta, grafik, tabel, serta interpretasi hasil analisis.
+
+Dashboard terdiri atas lima menu utama:
+
+- **Overview:** Gambaran umum penelitian, temuan utama, implikasi, rekomendasi, dan keterbatasan penelitian.
+- **Analisis Spasial:** Pemetaan wilayah dan analisis LISA.
+- **Analisis MAUP:** Perbandingan Scale Effect dan Zoning Effect.
+- **Sensitivitas Agregasi:** Analisis sensitivitas bobot spasial dan variasi wilayah.
+- **Data:** Informasi sumber data, variabel, statistik deskriptif, dan data penelitian.
 
 [Akses Dashboard MAUP dan Sensitivitas Agregasi](https://anggunvriska-maup-dan-sensitivitas-agregasi.share.connect.posit.cloud/)
 
 ## Struktur Repository
 
-- app.R : Syntax dashboard R Shiny.
-- Syntax analisis R : Tahapan analisis statistik spasial.
-- Dataset : Data penelitian Chicago ACS 2014.
-- Shapefile : Data spasial Chicago Community Areas.
-- Laporan : Laporan akhir penelitian.
+Repository ini memuat data, kode analisis, dashboard, dan dokumen pendukung penelitian.
 
-## Software dan Package
+| File atau Folder | Keterangan |
+|---|---|
+| app.R | Kode pengembangan dashboard R Shiny. |
+| Syntax R | Kode analisis statistik dan spasial. |
+| RMarkdown | Dokumentasi tahapan dan hasil analisis. |
+| Data/ | Dataset dan shapefile Chicago Community Areas. |
+| Laporan | Dokumen hasil penelitian. |
+| README.md | Informasi umum dan panduan project. |
 
-- R dan RStudio
-- Shiny
-- bslib
-- sf
-- spdep
-- dplyr
-- ggplot2
-- plotly
-- leaflet
-- DT
-- readxl
+## Cara Menjalankan Dashboard
+
+1. Unduh atau clone repository ini.
+2. Buka folder project melalui RStudio.
+3. Pastikan seluruh package yang dibutuhkan telah terinstal.
+4. Pastikan dataset dan shapefile tersedia sesuai lokasi yang tercantum dalam syntax.
+5. Buka file app.R dan klik Run App.
+
+Dashboard juga dapat diakses secara langsung melalui link yang telah disediakan tanpa perlu menginstal RStudio.
 
 ## Anggota Kelompok
 
-Rovita Dwi Pratiwi, Nurul Syfa Mauludina, Anggun Vriska Damayanti, Griselda Haifa Berwyn Pasya
-
-## Kesimpulan
-
-Hasil analisis spasial bersifat sensitif terhadap pemilihan skala, konfigurasi wilayah, dan matriks bobot spasial. Oleh karena itu, interpretasi hasil perlu mempertimbangkan MAUP.
+1. Rovita Dwi Pratiwi
+2. Nurul Syfa Mauludina
+3. Anggun Vriska Damayanti
+4. Griselda Haifa Berwyn Pasya
