@@ -1,9 +1,3 @@
-# ============================================================
-# DASHBOARD INTERAKTIF ANALISIS SPASIAL CHICAGO
-# MAUP: Scale Effect dan Zoning Effect
-# Tema warna: pastel tone
-# ============================================================
-
 # -------------------------
 # 1. PACKAGE
 # -------------------------
