@@ -34,8 +34,8 @@ suppressPackageStartupMessages({
 # -------------------------
 # 2. PATH DATA
 # -------------------------
-FILE_EXCEL <- "Chicago_ACS2014 (1).xlsx"
-FILE_SHP   <- "ComArea_ACS14_f.shp"
+FILE_EXCEL <- "Data/Chicago_ACS2014 (1).xlsx"
+FILE_SHP   <- "Data/ComArea_ACS14_f.shp"
 
 if (!file.exists(FILE_EXCEL)) stop("File Excel tidak ditemukan. Periksa FILE_EXCEL.")
 if (!file.exists(FILE_SHP)) stop("Shapefile tidak ditemukan. Periksa FILE_SHP.")
