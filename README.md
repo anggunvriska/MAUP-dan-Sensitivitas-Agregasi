@@ -91,7 +91,7 @@ Repository ini memuat data, kode analisis, dashboard, dan dokumen pendukung pene
 | app.R | Kode pengembangan dashboard R Shiny. |
 | Syntax R | Kode analisis statistik dan spasial. |
 | RMarkdown | Dokumentasi tahapan dan hasil analisis. |
-| Data/ | Dataset dan shapefile Chicago Community Areas. |
+| Data | Dataset dan shapefile Chicago Community Areas. |
 | Laporan | Dokumen hasil penelitian. |
 | README.md | Informasi umum dan panduan project. |
 
