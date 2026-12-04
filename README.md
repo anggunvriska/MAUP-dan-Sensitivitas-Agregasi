@@ -74,6 +74,14 @@ Dashboard terdiri atas lima menu utama:
 
 [Akses Dashboard MAUP dan Sensitivitas Agregasi](https://anggunvriska-maup-dan-sensitivitas-agregasi.share.connect.posit.cloud/)
 
+## Dokumentasi Analisis (RPubs)
+
+Tahapan pengolahan data dan analisis statistik spasial didokumentasikan menggunakan RMarkdown dan dipublikasikan melalui RPubs.
+
+Dokumentasi ini melengkapi dashboard dengan menyajikan proses analisis secara lebih terstruktur, mulai dari pengolahan data, pembentukan unit agregasi, pengujian statistik, hingga perbandingan hasil antar-konfigurasi wilayah.
+
+[Akses Dokumentasi Analisis melalui RPubs](https://rpubs.com/Rvitadwi06/spasial)
+
 ## Struktur Repository
 
 Repository ini memuat data, kode analisis, dashboard, dan dokumen pendukung penelitian.
@@ -95,7 +103,7 @@ Repository ini memuat data, kode analisis, dashboard, dan dokumen pendukung pene
 4. Pastikan dataset dan shapefile tersedia sesuai lokasi yang tercantum dalam syntax.
 5. Buka file app.R dan klik Run App.
 
-Dashboard juga dapat diakses secara langsung melalui link yang telah disediakan tanpa perlu menginstal RStudio.
+Dashboard dan dokumentasi analisis juga dapat diakses secara langsung melalui link yang telah disediakan tanpa perlu menginstal RStudio.
 
 ## Anggota Kelompok
 
